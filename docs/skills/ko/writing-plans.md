@@ -3,6 +3,8 @@
 > 원문: [`skills/writing-plans/SKILL.md`](../../../skills/writing-plans/SKILL.md)
 > 트리거(원문 유지): `Use when you have a spec or requirements for a multi-step task, before touching code`
 > 이 문서는 사람이 읽기 위한 번역본입니다. 에이전트가 따르는 정본은 영어 원문입니다.
+>
+> **포크 메모:** 이 포크는 writing-plans 를 v6.4.1 본문으로 유지합니다. 원본 v6.4.2 이후는 plan 에 함수 시그니처와 테스트만 적고 구현 본문은 구현자에게 맡기지만, 여기서는 코드 스텝마다 코드 블록을 요구합니다.
 
 ---
 
@@ -180,7 +182,3 @@ git commit -m "feat: add specific feature"
 
 **Native를 선택하면:**
 - **필수 서브스킬:** superpowers:executing-plans
-
-## 함께 있는 파일 (원문)
-
-- `plan-document-reviewer-prompt.md` — 계획 문서 리뷰어 프롬프트 템플릿

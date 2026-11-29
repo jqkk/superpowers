@@ -2,6 +2,10 @@
 
 `skills/*/SKILL.md` 15개를 한국어로 정리한 참조 문서입니다.
 
+**원문 기준: 원본 v7.0.2 (2026-11-03).** 단, 이 포크는 `writing-plans`를 v6.4.1 본문으로 유지합니다. 원본 v6.4.2 이후의 plan 은 구현 본문 없이 시그니처와 테스트만 담지만, 이 포크의 plan 은 코드 스텝마다 코드 블록을 담습니다.
+
+v7.0.1에서 SKILL.md 본문 일부가 `references/`로 옮겨진 스킬(subagent-driven-development, writing-skills)은 옮겨진 파일을 각 문서 끝 "부록"에 함께 번역했습니다.
+
 > **정본은 영어 원문입니다.** 에이전트가 실제로 읽고 따르는 것은 `skills/<이름>/SKILL.md`이고,
 > 이 디렉터리는 사람이 읽기 위한 번역·요약입니다. 원문과 내용이 다르면 원문이 맞습니다.
 >
@@ -15,8 +19,9 @@ using-superpowers  ← 세션 시작 시 항상 로드되는 진입점
         │
         ▼
   brainstorming ──────────────────────────────┐
-  (spike / bounded / architectural 분류)       │ spike → 답변만
-        │ architectural                        │ bounded → 짧은 설계 승인 후 바로 구현
+  (원하는 것·이유 파악 → 접근법 선택)         │ 간단·명확한 작업 → 바로 구현
+        │ design 문서 승인 후                  │ "바로 진행" 수락 → 설계 생략
+        │ (작은 변경은 짧게, 프로젝트는 전체)  │   (스스로 발동했을 때만 제안)
         ▼                                      │
   writing-plans  (계획 문서 작성 + 실행 방식 선택)│
         │                                      │
@@ -40,8 +45,8 @@ finishing-a-development-branch  ←───────────────
 | 스킬 | 언제 발동하나 | 핵심 한 줄 |
 |---|---|---|
 | [using-superpowers](using-superpowers.md) | 모든 대화 시작 시 | 1%라도 해당되면 스킬을 먼저 호출한다 |
-| [brainstorming](brainstorming.md) | 무언가 만들기 전 | spike/bounded/architectural로 분류하고 승인받기 전엔 구현 금지 |
-| [writing-plans](writing-plans.md) | 스펙이 나왔고 다단계 작업일 때 | 컨텍스트 0인 엔지니어용 계획서, 스텝당 2~5분 |
+| [brainstorming](brainstorming.md) | 무언가 만들기 전 | 원하는 것과 이유부터 묻고, design 문서 승인 전엔 구현 금지 (간단·명확한 작업은 바로) |
+| [writing-plans](writing-plans.md) | 스펙이 나왔고 다단계 작업일 때 | 컨텍스트 0인 엔지니어용 계획서, 스텝당 2~5분, 코드 스텝엔 코드 블록 필수 (포크: v6.4.1 유지) |
 | [executing-plans](executing-plans.md) | 인라인 실행을 선택했을 때 | 원장에 기록하며 혼자 실행, 마지막에 전체 리뷰 1회 |
 | [subagent-driven-development](subagent-driven-development.md) | 태스크가 독립적일 때 | 태스크마다 새 구현자 + 새 리뷰어, 수정 루프 최대 5라운드 |
 | [test-driven-development](test-driven-development.md) | 모든 기능·버그픽스 구현 전 | 실패하는 테스트 없이 프로덕션 코드 없음 |
